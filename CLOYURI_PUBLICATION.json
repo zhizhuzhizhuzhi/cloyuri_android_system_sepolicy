@@ -1,0 +1,8 @@
+{
+  "path": "system/sepolicy",
+  "repository": "cloyuri_android_system_sepolicy",
+  "source_revision": "0de73ac2f73049a7b2b1dd2a18ce6a257d5cf144",
+  "history": "current source snapshot; upstream ancestry is not included",
+  "excluded_files": [],
+  "verified_upstream_test_keys": []
+}
