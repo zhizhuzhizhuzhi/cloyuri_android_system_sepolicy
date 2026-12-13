@@ -1396,3 +1396,6 @@
 
 /system/bin/newfs_msdos                                           fsck_exec
 /system/bin/mediaserverwrapper                                    mediaserverwrapper_exec
+
+/data/misc/cloyuri_boot_evidence cloyuri_boot_evidence_data_file
+/data/misc/cloyuri_boot_evidence/test.log cloyuri_boot_evidence_data_file

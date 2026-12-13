@@ -912,6 +912,8 @@ ro.lmk.direct_reclaim_threshold_ms u:object_r:lmkd_config_prop:s0 exact int
 ro.lmk.use_minfree_levels       u:object_r:lmkd_config_prop:s0 exact bool
 ro.lmk.use_new_strategy         u:object_r:lmkd_config_prop:s0 exact bool
 ro.lmk.use_psi                  u:object_r:lmkd_config_prop:s0 exact bool
+ro.lmk.reclaim_guard_kb        u:object_r:lmkd_config_prop:s0 exact int
+ro.lmk.wmark_boost_cap          u:object_r:lmkd_config_prop:s0 exact int
 ro.lmk.upgrade_pressure         u:object_r:lmkd_config_prop:s0 exact int
 lmkd.reinit                     u:object_r:lmkd_prop:s0 exact int
 
@@ -1471,6 +1473,7 @@ ro.hardware.16kb_hardware_unsupported u:object_r:exported_default_prop:s0 exact 
 
 ro.hw_timeout_multiplier u:object_r:hw_timeout_multiplier_prop:s0 exact int
 
+ro.hwui.use_separate_pipeline_cache u:object_r:exported_default_prop:s0 exact bool
 ro.hwui.use_vulkan u:object_r:exported_default_prop:s0 exact bool
 
 # ro.kernel.* properties are emulator specific and deprecated. Do not use.
@@ -1962,3 +1965,20 @@ service.aiseal. u:object_r:aiseal_prop:s0
 # Wear dynamic thermal profile property
 thermal.dynamic_config_profile    u:object_r:thermal_profile_prop:s0 exact enum default setup kids_setup kids
 
+
+# Read-only device compatibility capabilities consumed by platform code.
+ro.cloyuri.compat.fingerprint_bridge u:object_r:exported_default_prop:s0 exact bool
+ro.cloyuri.compat.fingerprint_geometry u:object_r:exported_default_prop:s0 exact bool
+ro.cloyuri.compat.camera u:object_r:exported_default_prop:s0 exact bool
+ro.cloyuri.compat.linear_brightness u:object_r:exported_default_prop:s0 exact bool
+ro.cloyuri.compat.hd217_panel u:object_r:exported_default_prop:s0 exact bool
+ro.cloyuri.compat.tilt_pickup u:object_r:exported_default_prop:s0 exact bool
+ro.cloyuri.compat.pocket_mode u:object_r:exported_default_prop:s0 exact bool
+ro.cloyuri.compat.charging_limits u:object_r:exported_default_prop:s0 exact bool
+ro.cloyuri.compat.touch_rate u:object_r:exported_default_prop:s0 exact bool
+ro.cloyuri.udfps.x u:object_r:exported_default_prop:s0 exact int
+ro.cloyuri.udfps.y u:object_r:exported_default_prop:s0 exact int
+ro.cloyuri.udfps.radius u:object_r:exported_default_prop:s0 exact int
+ro.cloyuri.compat.sensor_scalar u:object_r:exported_default_prop:s0 exact bool
+
+ro.cloyuri.compat.sensor_light_proximity_data u:object_r:exported_default_prop:s0 exact bool
